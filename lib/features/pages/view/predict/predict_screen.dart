@@ -119,7 +119,7 @@ class _StockPredictionScreenState extends State<StockPredictionScreen> {
               controller: priceControllers[index],
               keyboardType: TextInputType.number,
               style: GoogleFonts.jetBrainsMono(
-                  color: _text, fontSize: 15),
+                  color: AppColors.black, fontSize: 15),
               decoration: InputDecoration(
                 hintText: 'Price ${index + 1}',
                 hintStyle: GoogleFonts.syne(color: AppColors.black, fontSize: 15),
