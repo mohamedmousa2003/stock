@@ -19,6 +19,10 @@ class SecureCacheHelper {
     await _storage.delete(key: key);
   }
 
+  static Future<void> refreshData({required String key}) async {
+    await _storage.read(key: key);
+  }
+
   static Future<void> clear() async {
     await _storage.deleteAll();
   }

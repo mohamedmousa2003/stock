@@ -10,7 +10,7 @@ class UseCaseLastFiveAdjusted {
   UseCaseLastFiveAdjusted(this._predictRepo);
 
   Future<Result<ResponseLastFivePrices>> call(String symbol)async{
-    final response= _predictRepo.getLastFiveAdjusted(symbol);
+    final response = await _predictRepo.getLastFiveAdjusted(symbol);
     return response;
 
   }

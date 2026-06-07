@@ -1,6 +1,17 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
+  static const orange = Color(0xffCF7E48);
+  static const pink = Color(0xffED1E79);
+
+  static const bg = Color(0xFF0A0C10);
+  static const surface = Color(0xFF111318);
+  static const surface2 = Color(0xFF181C23);
+  static const border = Color(0x12FFFFFF);
+  static const text = Color(0xFFF0F2F7);
+  static const muted = Color(0xFF6B7280);
+  static const accent = Color(0xFFC8F135);
+
   static const white= Colors.white;
   static const black= Colors.black;
   static const gray= Colors.grey;

@@ -1,13 +1,14 @@
 import 'package:bloc/bloc.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:stock_project/config/di/di.dart';
-import 'config/route_manager/route_generator.dart';
-import 'config/route_manager/routes.dart';
+import 'package:stock_project/config/route_manager/route_generator.dart';
+import 'package:stock_project/config/route_manager/routes.dart';
+
+import 'config/di/di.dart';
 import 'core/helpers/custom_bloc_observer.dart';
 import 'core/theme/app_theme.dart';
 
-void main() {
+void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   configureDependencies();
   Bloc.observer = CustomBlocObserver();
@@ -30,6 +31,7 @@ class MyApp extends StatelessWidget {
           title: 'Stock App',
           initialRoute: Routes.splashRoute,
           onGenerateRoute: RouteGenerator.getRoute,
+
         );
       }
     );
@@ -37,5 +39,6 @@ class MyApp extends StatelessWidget {
 }
 
 
-///? mousa1152003@gmail.com
-///? Mousa@123
+///? mohamed@gmail.com
+///? Mohamed@123
+/// 4242 4242 4242 4242

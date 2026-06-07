@@ -2,6 +2,8 @@ import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
 import 'package:injectable/injectable.dart';
 import 'package:pretty_dio_logger/pretty_dio_logger.dart';
+import 'package:stock_project/config/module/token_interceptor.dart';
+
 import '../../core/utils/end_point_const.dart';
 import '../api/api_client.dart';
 
@@ -15,9 +17,14 @@ abstract class ApiModule {
   }
 
   @lazySingleton
+  AuthApiClient authApiClient(Dio dioAuth) =>
+      AuthApiClient(dioAuth);
+
+  @lazySingleton
   Dio provideDio(BaseOptions option, PrettyDioLogger logger) {
     var dio = Dio(option);
     dio.interceptors.add(logger);
+    dio.interceptors.add(TokenInterceptor());
     return dio;
   }
 

@@ -14,7 +14,7 @@ class CompanyField extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        SectionTextLabel(label: AppString.companySymbol),
+        SectionTextLabel(label: AppStrings.companySymbol),
         const SizedBox(height: 10),
         Container(
           decoration: BoxDecoration(
@@ -28,7 +28,7 @@ class CompanyField extends StatelessWidget {
                 color: AppColors.black,
                 fontSize: 18, fontWeight: FontWeight.bold),
             decoration: InputDecoration(
-              hintText: AppString.enterCompany,
+              hintText: AppStrings.enterCompany,
               hintStyle: GoogleFonts.syne(color: AppColors.gray, fontSize: 13),
               prefixIcon: const Icon(Icons.business_rounded,
                   color: AppColors.black, size: 30),

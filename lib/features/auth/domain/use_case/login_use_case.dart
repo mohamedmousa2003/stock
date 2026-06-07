@@ -1,5 +1,6 @@
 import 'package:injectable/injectable.dart';
-import '../../../../../config/error_handling/result.dart';
+
+import '../../../../config/error_handling/result.dart';
 import '../entities/auth_entity.dart';
 import '../repositories/auth_repo.dart';
 
